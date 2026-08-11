@@ -1,33 +1,36 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
   <meta charset="utf-8" />
-  <title>Trendy – Tech shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechGadgets – Electronics Store</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="hero">
-    <nav><b>Trendy</b><span>Winter Sale – 10% off</span></nav>
+    <nav><b>TechGadgets</b><span>Tech Sale – 10% off</span></nav>
     <h1>New Collection</h1>
-    <p>RAM, SSD, Graphics Card – Everything is here</p>
+    <p>Phones, Laptops, Accessories – Everything in one place.</p>
   </header>
 
   <section class="filters">
     <button data-f="all" class="f active">All</button>
-    <button data-f="shirt" class="f">RAM</button>
-    <button data-f="pants" class="f">SSD</button>
-    <button data-f="shoes" class="f">Graphics Card</button>
-    <label class="in-stock"><input id="stock" type="checkbox" checked /> In-stock only</label>
+    <button data-f="phone" class="f">Phones</button>
+    <button data-f="laptop" class="f">Laptops</button>
+    <button data-f="accessories" class="f">Accessories</button>
+    <label class="in-stock">
+      <input id="stock" type="checkbox" checked /> In-stock only
+    </label>
   </section>
 
   <main id="grid" class="grid"></main>
 
   <aside class="summary">
     <div>Items: <b id="count">0</b></div>
-    <div>Discounted total: <b id="total">Tk0</b></div>
+    <div>Discounted total: <b id="total">৳0</b></div>
   </aside>
 
-  <footer>© Trendy 2026</footer>
+  <footer>© TechGadgets 2026</footer>
   <script src="app.js"></script>
 </body>
 </html>
